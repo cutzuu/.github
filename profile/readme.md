@@ -1,1 +1,3 @@
-12/24/26
+- [Youtube](https://www.youtube.com/@cutzuu)
+- [Modrinth](https://modrinth.com/user/cutzuu)
+- [Discord](https://discord.gg/2v6RU6WH4x)
