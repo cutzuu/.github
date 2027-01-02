@@ -1,3 +1,3 @@
 - [Youtube](https://www.youtube.com/@cutzuu)
 - [Modrinth](https://modrinth.com/user/cutzuu)
-- [Discord](https://discord.gg/2v6RU6WH4x)
+- Discord: @cutzuu  / No server for now.
